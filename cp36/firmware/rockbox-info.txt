@@ -1,0 +1,17 @@
+Target: ipod6g
+Target id: 71
+Target define: -DIPOD_6G
+Memory: 64
+CPU: arm
+Manufacturer: s5l8702
+Version: V1.5.0-CP36
+Binary: rockbox.ipod
+Binary size: 2151316
+Voice format: 400
+Actual size: 2151308
+RAM usage: 20618392
+Features: accessory_supply:backlight_brightness:crossfade:headphone_detection:hold_button:hotkey:lcd_bitmap:lcd_non-mono:lcd_color:lcd_sleep:morse_input:pitchscreen:multivolume:quickscreen:rtc:serial_port:swcodec:tagcache:tc_ramcache:charging:usb_charging_enable:wheel_acceleration:lineout_poweroff:large_plugin_buffer:albumart:disk_storage:scrollwheel:usb_power:usbstack:himem:hardware_click:play_frequency:clear_settings_on_hold:perceptual_volume:codec_aac_he
+gcc: arm-none-eabi-gcc.exe (GNU Arm Embedded Toolchain 9-2020-q2-update) 9.3.1 20200408 (release)
+ld: GNU ld (GNU Arm Embedded Toolchain 9-2020-q2-update) 2.34.0.20200428
+Host gcc: gcc (GCC) 16.2.0
+Host system: MSYS_NT-10.0-26200

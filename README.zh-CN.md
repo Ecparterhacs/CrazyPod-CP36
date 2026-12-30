@@ -1,3 +1,36 @@
+# CrazyPod CP36 · iPod Classic
+
+[**下载升级包 / Download**](https://github.com/Ecparterhacs/CrazyPod-CP36/releases/tag/v1.5.0-cp36) · [**刷机与回退 / Install & roll back**](cp36/INSTALL.md) · [**故障记录 / Known issues**](cp36/ISSUES.md) · [**编译与测试 / Build & test**](cp36/BUILD.md)
+
+> **预发布 · 请在苹果系统下传输文件。** CP35 的 CrazyPod USB 模式曾报 CRC 错误，原因待查。CP36 已在一台改装机上写入并读回校验，实机启动、播放和电量走势仍待确认。
+>
+> **Pre-release · Use Apple firmware for file transfers.** A physical USB write under CP35 failed with a CRC error. The cause is unresolved. Both CP36 files were installed and verified by readback on one modified iPod. Physical boot, playback and battery behavior await confirmation.
+
+社区维护的 [Gigass/CrazyPod V1.5.0](https://github.com/Gigass/CrazyPod/releases/tag/V1.5.0) 衍生版，仅适用于 `ipod6g`。升级需要能工作的双启动引导及配套 V1.5.0 资源。先在电脑上备份，再更新 `.rockbox` 中的两个文件。此包不含引导程序或苹果固件。
+
+Community fork of [Gigass/CrazyPod V1.5.0](https://github.com/Gigass/CrazyPod/releases/tag/V1.5.0) for `ipod6g`. Start with working dual boot and matching V1.5.0 resources. Back up to a computer before updating the two files inside `.rockbox`. The update omits the bootloader and Apple firmware.
+
+## 改动与限制 / Changes and limits
+
+| 中文 | English |
+| --- | --- |
+| 插拔电源时平滑显示电量，保留低压保护。供电不足时，插线也可能掉电。 | The meter carries the reading across cable changes. Low-voltage safeguards remain in place. A weak supply can still allow discharge. |
+| 曲库扫描显示统计、读取、索引、保存和确认阶段。 | Library scans show counting, reading, indexing, saving and confirmation. |
+| 增大主线程栈，处理备忘录初始化引发的 `Stkov main`。 | A larger main stack accommodates Notes initialization at startup. |
+| 针对特定 MTS400 配置保留空闲供电，写入部分块前核对失败后的重读结果。此策略可能增加耗电。 | A narrowly matched MTS400 profile retains power at idle and checks repeated reads after a failed partial-block pre-read. Idle power use can increase. |
+
+| 电量与读取进度 / Charge and scan | 拔线与保存确认 / Unplug and save |
+| --- | --- |
+| ![充电时 25% / 25% charging](cp36/screens/charging.png) | ![拔线后 25% / 25% on battery](cp36/screens/battery.png) |
+| ![曲库读取 / Reading library](cp36/screens/reading.png) | ![保存确认 / Confirming save](cp36/screens/saving.png) |
+
+以上为 ARM 模拟画面。下方为原作者的项目说明。请按本页上方的 CP36 指南安装。
+These frames come from ARM simulation. The original project README follows. For CP36 installation, use the guide above.
+
+[GPL v2](LICENSE) · [项目来源与署名 / Credits and attribution](NOTICE) · [原项目 / Upstream](https://github.com/Gigass/CrazyPod) · [源码与测试分支 / Source and tests](https://github.com/Ecparterhacs/CrazyPod-CP36/tree/cp36/ipod6g)
+
+---
+
 <h1 align="center">
   <a href="https://ultrapod.gigassbox.com/crazypod/">▶ 查看 CrazyPod 在线演示</a>
 </h1>
